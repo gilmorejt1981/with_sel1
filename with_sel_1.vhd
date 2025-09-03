@@ -15,8 +15,9 @@ begin
 
 with input select
 output 	<= "0001" when "00",
-		<= "0010" when "01",
-		<= "0100" when "10",
-		<= "1000" when others;
+		"0010" when "01",
+		"0100" when "10",
+		"1000" when others;
+
 
 end WITH_SELECT;
